@@ -1,0 +1,300 @@
+\documentclass[11=pt]{article}       % set main text size
+\usepackage[letterpaper,                % set paper size to letterpaper. change to a4paper for resumes outside of North America
+top=0.3in,                          % specify top page margin, default 0.5in
+bottom=0.3in,                       % specify bottom page margin, default 0.5in
+left=0.5in,                         % specify left page margin
+right=0.5in]{geometry}              % specify right page margin
+                       
+\usepackage{XCharter}               % set font
+\usepackage[T1]{fontenc}            % output encoding
+\usepackage[utf8]{inputenc}         % input encoding
+\usepackage{enumitem}               % enable lists for bullet points: itemize and \item
+\usepackage[hidelinks]{hyperref}    % format hyperlinks
+\usepackage{titlesec}               % enable section title customization
+\raggedright                        % disable text justification
+\pagestyle{empty}                   % disable page numbering
+% ensure PDF output will be all-Unicode and machine-readable
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% format section headings: bolding, size, white space above and below
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule\vspace{-6.5pt}]
+
+% format bullet points: size, white space above and below, white space between bullets
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+\setlist[itemize]{itemsep=-2pt, leftmargin=12pt, topsep=7pt} %%% Test various topsep values to fix vertical spacing errors
+
+% resume starts here
+% version for general computer science / software jobs; the AI/ML version is faycal_kilali_resume_2pager.tex
+\begin{document}
+
+% name
+\centerline{\Huge Faycal Kilali}
+
+\vspace{5pt}
+
+% contact information
+% ORIGINAL %\centerline{\href{mailto:name@gmail.com}{name@gmail.com} | \href{https://mitcommlab.mit.edu/meche/commkit/portfolio/}{portfolio.com} | \href{https://old.reddit.com/r/EngineeringResumes/wiki/index\#wiki_portfolios}{github.com/name}}
+\centerline{\href{mailto:root@faycalkilali.com}{root@faycalkilali.com} | \href{tel:5148866179}{514-886-6179} | \href{https://github.com/faycalki}{github.com/faycalki} | \href{https://www.linkedin.com/in/faycal-kilali-81940a258/}{linkedin.com/in/faycal-kilali} | \href{https://www.faycalkilali.com/}{faycalkilali.com}}
+
+\vspace{-10pt}
+
+% education section
+\section*{Education}
+\textbf{Université de Montréal} -- M.Sc. Computer Science -- Montreal, QC \hfill 2026 -- 2028 \\
+\vspace{-7pt}
+
+\begin{itemize}
+  %\item Ranked \textbf{\#3} for AI in Canada \& \textbf{\#9} worldwide (2025 Shanghai Ranking); 
+  %home to \textbf{MILA}---one of the world's largest academic AI research centres, 
+  %co-founded by Turing laureate \textbf{Yoshua Bengio}.
+  \item Focus: Artificial Intelligence (Machine Learning) -- \textbf{Mila (Quebec AI Institute)}-affiliated coursework.
+  %\item Concentrating in AI/ML through \textbf{MILA (Quebec AI Institute)}-affiliated coursework at UdeM.
+\item \textbf{Graduate Tuition Scholarship:} \$22,008 CAD (2026--2028)
+\vspace{-5pt}
+\end{itemize}
+
+
+
+\textbf{Mount Allison University} -- B.Sc. (Hons) Computer Science and Mathematics -- Sackville, NB \hfill 2022 -- 2026 \\
+\vspace{-7pt}
+\begin{itemize}
+%  \item Honours degree in CS \& Mathematics; capstone in enterprise database systems 
+%  (content-aware document search engine, PostgreSQL, MVC, CI/CD).
+\item \textbf{Founder \& President}, AI \& Robotics Society \hfill 2023--2026
+\begin{itemize}
+  \vspace{-9pt}
+  \item Grew to \textbf{62 members}; recruited \textbf{3 faculty advisors} and 
+  secured hardware resources \& funding for projects
+  \item Organized project plans and coordinated members around hands-on 
+  AI \& robotics initiatives.
+\end{itemize}
+\vspace{-7pt}
+
+  \item \textbf{Co-Founder \& VP}, Mature Students Club --- led recruitment at club fairs, 
+  engaging \textbf{50+} prospective members; organized peer tutoring sessions in 
+  CS \& mathematics. \hfill 2023--2025
+\end{itemize}
+
+  %\item GPA:  
+  %\item Thesis:
+%\item \textbf{Advanced Mathematical Conduct} -- Self-Study in Pure Mathematics \vspace{-3pt}
+%\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt]
+%  \item \textbf{Theoretical Mastery:} Successfully proved over 600 mathematical propositions through rigorous logical analysis
+%  \item \textbf{Independent Studies:} Conducted self-directed study in advanced mathematical concepts prior to university
+%  \item \textbf{Documentation:} Maintained detailed proof documentation demonstrating thorough understanding
+%\end{itemize}
+\vspace{-5pt}
+\textbf{Certifications:} \emph{Machine Learning with Python} (IBM), \emph{Object-Oriented Design} (UAlberta), \emph{Microsoft Learn AI Skills} (Microsoft) \\
+\vspace{-15pt}
+%\section*{Professional Development}
+%\textbf{French Language Training} -- Quebec Government Francisation Program (MIFI) -- Montreal, QC \hfill 2025 \\
+%\emph{Completed intensive French language coursework at Université du Québec à Montréal}
+%\vspace{-13pt}
+
+%\vspace{-24pt}
+
+%\section*{Certifications}
+%\emph{Machine Learning with Python} -- IBM, Coursera \hfill 2024 \\
+%\emph{Object-Oriented Design} -- University of Alberta, Coursera \hfill 2024 \\
+%\emph{Microsoft Learn AI Skills Challenge}, Microsoft Corporation \hfill 2023\\
+%\vspace{-9.5pt}
+%\vspace{-6.5pt}
+
+% experience section
+\section*{Experience}
+
+\textbf{Teaching Assistant,} Université de Montréal -- Montreal, QC \hfill Sep 2026 -- Present \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Run weekly \textbf{Mathematica/Wolfram Language} labs for undergraduate students, teaching functional \& symbolic programming: expressions, lists, functions, recursion, iteration, differentiation, integration, and 2D/3D graphics
+  \item Present and solve lab problems live and hold dedicated office hours, reinforcing computational thinking and mathematical programming fluency across the class
+\end{itemize}
+\vspace{-5pt}
+
+
+\textbf{Full-Stack Software Developer,} AI Object Detection Framework and Educational Tool \hfill May 2024 -- Sep 2024 \\
+\textit{Grant-funded entrepreneurial venture supported by Mount Allison University} -- Sackville, NB | \href{https://github.com/faycalki/object-detection-educator}{GitHub} \\
+
+\vspace{-7pt}
+\begin{itemize}
+    \item Secured \$5,000 in funding through the \$4,000 TD Ignite Grant and a \$1,000 third-place Pitch Competition award; led development of an AI-powered educational tool.
+    \item Implemented YOLOv10 object detection with a Flask backend, Streamlit web interface, and Tkinter GUI, supporting 243 languages.
+    \item Built image/video detection workflows and a multilingual educational game using translated object names; integrated REST APIs, multi-platform deployment, and technical documentation.
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Mathematics and Computer Science Peer Tutor,} Mount Allison University -- Sackville, NB \hfill Mar 2023 -- Sep 2024 \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Tutored 50+ students, with positive feedback; authorized tutor for Applied Calculus, Calculus 2, Discrete Structures, and Programming Techniques \& Algorithms
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Technical Lead,} Greater Dorchester Moving Forward -- Dorchester, NB \hfill Jan 2023 -- August 2023 \\
+\vspace{-7pt}
+\begin{itemize}
+  \item Spearheaded technology operations for a nonprofit organization by leading data collection, mapping, and software development--enhancing impact and advancing the mission
+  \item Collaborated with other departments within the organization to integrate technical solutions relevant to the seated board
+  %\item Coordinated a team of volunteers and staff members for data collection, fostering a productive work environment
+\end{itemize}
+
+\vspace{-20pt}
+
+% Projects Section
+
+\section*{Selected Projects}
+
+
+
+
+\textbf{Content-Aware Enterprise Document Search \& Management System} | Java, PostgreSQL (SQL), JDBC, PDFBox, Bash, MVC, Agile, Scrum, DevOps, Figma | \href{https://github.com/faycalki/Document-Search-and-Management-System}{GitHub} \hfill 2025
+\vspace{-7pt}
+\begin{itemize}
+\item \textbf{Architected} a decoupled \textbf{MVC} system using \textbf{Dependency Injection} to orchestrate state management between the front-end and the application's backend, significantly reducing component coupling and enhancing system modularity
+\item \textbf{Designed} a hybrid search algorithm combining PostgreSQL's \texttt{tsvector} for optimized metadata retrieval ($O(\log n)$) with a custom Java-based regex engine for deep content analysis of binary PDF blobs, enabling granular pattern matching
+%\item \textbf{Engineered} a content-aware search engine using \textbf{Apache PDFBox} to index binary PDF data (\texttt{BYTEA}), and optimized data removal logic to eliminate redundant SQL queries, ensuring efficient $O(1)$ (constant) removal performance.
+%\item \textbf{Enforced} rigorous software engineering standards across the development lifecycle, mandating strict \textbf{Git} branching strategies (feature/release workflows), atomic commits, and comprehensive \textbf{JavaDoc} documentation to ensure repository health and code maintainability.
+%\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing sprint backlogs and user stories, while establishing \textbf{DevOps} best practices for version control (branching strategies, CI/CD pipelines) to ensure stable releases.
+%\item \textbf{Established} Scrum best practices by authoring comprehensive technical documentation including UML architectural diagrams and API specifications
+%\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing Sprint backlogs and User Stories, while serving as Technical Lead to resolve merge conflicts and enforce atomic commit standards.
+\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow, serving as \textbf{Technical Lead} to mentor peers on Git best practices, resolve merge conflicts, and manage technical debt to ensure on-time delivery of prototypes
+\item \textbf{Established} comprehensive \textbf{DevOps} and documentation standards, authoring UML architectural diagrams and configuring \textbf{CI/CD} pipelines (Gradle) to standardize the build and release lifecycle for the team
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{NHL Goal Prediction: Model-as-a-Service} (team of 4) | Python, Flask, REST, W\&B, pandas, Git | \href{https://github.com/faycalki/IFT-6758}{GitHub} \hfill 2026
+\vspace{-7pt}
+\begin{itemize}
+  \item Built a \textbf{Flask REST API} and Python client that serve model predictions, with logging, error handling, local model caching, and live model swapping from a versioned registry
+  \item Provided the service behind the Streamlit app my team containerized with \textbf{Docker} and deployed to \textbf{Google Cloud Run}
+  \item Corrected game-ID logic in the NHL API data pipeline and built features and baseline models from 519,000+ shots
+  \item Reviewed teammates' pull requests and enforced the branching workflow, keeping raw datasets out of version control
+\end{itemize}
+\vspace{-5pt}
+
+\newpage % keeps this heading with its bullets
+\textbf{Room Scanner \& Voice Guidance System} | Python, YOLOv10, Raspberry Pi, Bash, Computer Vision | \href{https://github.com/faycalki/room-scanner-rpi}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Engineered embedded room scanning system integrating computer vision with custom hardware circuits (GPIO, LED indicators, push-button controls), implementing both hardware and software debouncing techniques
+  \item Developed real-time voice feedback system for object detection with respect to the physical location of the system, providing information/guidance for blind individuals throughout the observable area
+  \item Created comprehensive documentation of the hardware schematics and the software components with automated installation scripts, thereby emphasizing reproducible deployment
+\end{itemize}
+
+\textbf{Multi-Paradigm Wordle Puzzle Solver AI Agent} | Python, Streamlit, Information Theory, AI | \href{https://github.com/faycalki/ai-vs-words}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Built an agent combining four AI paradigms (Information-Theoretic, Model-Based, Goal-Based, Utility-Based), using entropy and information gain to select guesses and achieve 3--5 guess performance 
+  \item Architected Streamlit visualization dashboard displaying real-time AI decision-making with time complexity of $O(W^2L)$, demonstrating advanced algorithm optimization and probabilistic reasoning
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Multivariate Regression Framework} | Python, PyTorch, NumPy, Machine Learning, AI | \href{https://github.com/faycalki/MultivariateRegression}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Developed machine learning framework from mathematical foundations, implementing gradient descent optimization, L2 regularization (Ridge), and closed-form solutions using PyTorch and NumPy
+  \item Conducted five experiments examining noise sensitivity, training set impact, parameter complexity, and regularization effects, with visualizations demonstrating theoretical ML concepts in practice
+\end{itemize}
+\vspace{-5pt}
+
+%\textbf{Variable Elimination for Bayesian Networks} | Python, Probability and Statistics | \href{https://github.com/faycalki/VariableEliminationAlgorithm}{GitHub} \hfill 2024
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Implemented Variable Elimination Algorithm for Bayesian Networks to compute probability distributions with evidence
+%%  \item Optimized sum-product computation for efficient inference in complex probabilistic networks
+%\end{itemize}
+
+\vspace{-2pt}
+
+\textbf{Dreamy Pastures (Multiplayer Board Game Engine)} | Java, UML, OOP, Multiplayer | \href{https://github.com/faycalki/Dreamy-Pastures}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Collaboratively developed local multiplayer board game supporting up to 4 concurrent players with real-time state synchronization and turn-based game logic, demonstrating OOP Design Patterns, and extensive UML Documentation
+\end{itemize}
+
+\vspace{-5pt}
+
+\textbf{Design Patterns Library} | Java, UML | \href{https://github.com/faycalki/OOP-Design-Patterns}{GitHub} \hfill 2024
+\vspace{-7pt}
+\begin{itemize}
+  \item Created detailed library of OOP design patterns with UML diagrams and implementations, aligning with best practices.
+\end{itemize}
+
+\vspace{-5pt}
+
+
+\textbf{RSA Encryption \& Decryption System} | Python, RSA, Security | \href{https://github.com/faycalki/RSA_Encryption_and_decryption}{GitHub} \hfill 2021
+\vspace{-7pt}
+\begin{itemize}
+  \item Implemented RSA cryptography from scratch without cryptographic libraries, developing custom modules for prime generation, modular arithmetic, modular exponentiation, Euler's totient function, and extended GCD to support file and string encryption.
+%  \item Developed modular encryption system supporting both file and string encryption/decryption with Unicode numeral representation, integrating multiple in-house implementations of the algorithms (prime generation, modular arithmetic, extended GCD) into a cohesive cryptographic framework
+  %\item Built RSA encryption from mathematical foundations using self-developed modules for prime generation, modular arithmetic, modular exponentiation, Euler's totient function, and extended GCD, without cryptographic libraries.
+\end{itemize}
+
+\vspace{-5pt}
+
+\textbf{Centralized Master Server} | Python, PHP, Online | \href{https://github.com/faycalki/master-server-warband}{GitHub} \hfill 2019
+\vspace{-7pt}
+\begin{itemize}
+  \item Architected first-of-its-kind centralized master server for Mount \& Blade: Warband, enabling real-time notifications to players without requiring client-side code updates
+\end{itemize}
+
+\vspace{-5pt}
+
+%\textbf{Expanded Avatar Hand Interactions (EAHI)} | Unity, VR, Haptics, Interaction Design | \href{https://github.com/faycalki/EAHI}{GitHub}
+%\vspace{-7pt}
+%\begin{itemize}
+%  \item Founded and developed an open-source framework for virtual-reality avatar hand interactions, with configurable haptic feedback, audio, and visual effects
+%  \item Packaged reusable Unity components and documented avatar integration to support customizable hand interactions
+%\end{itemize}
+
+%\vspace{-5pt}
+
+
+\textbf{Open Source Video Games} | MBScript, Python, PHP | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=582428582}{Floris Evolved} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=1302156823}{Tainted Paths} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=770266833}{Medieval Conquests} \hfill 2015-2019
+\vspace{-7pt}
+\begin{itemize}
+  \item Founded and led development of three major game modifications with \textbf{314,000+ active subscribers} and \textbf{1.3+ million unique visitors} across platforms, achieving \textbf{90-95\% positive ratings}
+  \item Architected \& developed approximately 100,000 lines of MBScript \& Python code for game logic and modular systems
+  \item Managed distributed teams of volunteers across multiple years, whereby they assisted with various aspects of game development including translation, art, testing, and design
+\end{itemize}
+
+\vspace{-20pt}
+
+% skills section
+\section*{Skills}
+
+\textbf{Programming Languages:} Python, Java, C, C++, SQL, Bash/Shell, MBScript, Assembly (MIPS, RISC-V), Wolfram Language, LaTeX \\
+\textbf{Software Engineering:} Object-Oriented Programming \& Design (OOP), Design Patterns, MVC Architecture, Dependency Injection, System Design, REST API Design, Code Review, CI/CD, UML, Technical Documentation, Parallel Processing, Procedural Programming, Logic Programming, Database Programming \\
+\textbf{Frameworks \& Libraries:} Flask, Streamlit, Tkinter, JDBC, PDFBox, PyTorch, TensorFlow, Keras, scikit-learn, NumPy, SciPy, pandas, Matplotlib, Seaborn, OpenCV, YOLOv10 \\
+\textbf{Tools \& Platforms:} Git, GitHub, Docker, Gradle, PostgreSQL, Linux/Unix, Windows, AWS, Azure, Weights \& Biases, Jupyter, Conda, uv, Figma, Unity, Raspberry Pi, Arduino, Mathematica \\
+\textbf{Methodologies:} Agile, Scrum, DevOps \\
+\textbf{Computer Science:} Software Design, Operating Systems, Advanced Data Structures \& Algorithms, Database Systems, Computer Networks, Algorithm Analysis, Systems Programming, Digital Electronics and Digital Signal Processing, Simulation and Modeling, Computer Organization \& Architecture \\
+\textbf{Algorithmic Paradigms:} Divide and Conquer, Greedy Algorithms, Dynamic Programming, Decrease and Conquer \\
+\textbf{Machine Learning \& Data Science:} Classification \& regression, neural networks (CNNs, transformers), reinforcement learning, natural language processing (NLP), LLM agents \& tool calling, feature engineering, model evaluation, model serving, experiment tracking, hypothesis testing, data visualization \\
+\textbf{Domain Expertise:} Low-level programming, Game Engines, Security/Cryptography, Server Infrastructure, GIS, Computer Graphics, Haptics, VR/AR, GPU, CPU \\
+\textbf{Embedded Systems \& Hardware:} Hardware Design, Hardware Schematics, Debouncing, Automation \\
+\textbf{Mathematics:} Vector Calculus, Multivariable Calculus, Advanced Linear Algebra, Mathematical Modeling, Probability and Statistics, Discrete Structures, Real Analysis, Mathematical Optimization, Modern Algebra, Differential Equations, Physics \\
+\textbf{Languages:} English (Native), French, Standard Arabic (Professional), Saudi Arabic (Professional), Darija (Native)\\
+
+
+
+\vspace{-12.5pt}
+
+%\section*{Transferable Skills}
+
+%\emph{Leadership}: Led diverse teams to deliver high-quality results, demonstrating strategic vision and inspiration\\
+%\emph{Communication}: Mentored 50+ students, simplified concepts, and secured funding through compelling pitches\\
+%\emph{Project Management}: Directed large-scale projects with 314,000+ users, ensuring timely delivery and satisfaction\\
+%\emph{Problem Solving}: Proved 600+ mathematical propositions, showcasing advanced analytical and logical skills\\
+
+%\vspace{-9.5pt}
+
+
+
+
+
+
+
+\end{document}
