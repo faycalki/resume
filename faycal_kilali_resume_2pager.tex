@@ -147,16 +147,26 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{NHL Expected-Goals Prediction \& Model Serving} (team of 4) | Python, scikit-learn, Flask, W\&B, pandas | \href{https://github.com/faycalki/IFT-6758}{GitHub} \hfill 2026
 \vspace{-7pt}
 \begin{itemize}
-  \item Engineered shot distance and angle features from \textbf{519,000+ NHL shots} and trained logistic regression baselines tracked in Weights \& Biases, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model, tuned gradient boosting: 0.77)
-  \item Built the \textbf{Flask inference API} and Python client, with live model swapping from the W\&B model registry, that serve goal probabilities to the team's Dockerized Streamlit app for live games
+  \item Engineered shot distance and angle features from \textbf{519,000+ NHL shots} and trained logistic regression baselines, tracked and registered in \textbf{Weights \& Biases}, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model: 0.77)
+  \item Built the \textbf{model-as-a-service}: a Flask inference API and Python client with live model swapping from the W\&B registry, used by the Streamlit app my team containerized with Docker and deployed to \textbf{Google Cloud Run}
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Machine Learning Kaggle Competitions} (solo, graduate course) | Python, PyTorch, scikit-learn, CNNs, CUDA \hfill 2026
+\textbf{Machine Learning Kaggle Competitions} (solo, graduate course) | Python, scikit-learn, pandas, Seaborn, PyTorch \hfill 2026
 \vspace{-7pt}
 \begin{itemize}
-  \item \textbf{LLM Refusal Prediction:} Predicted whether a language model refuses a request from 9 numeric features; raised 5-fold macro F1 from 0.61 (logistic regression) to \textbf{0.80} (MLP) through EDA, polynomial features, and stratified cross-validation
-  \item \textbf{Gravitational Lens Mass Estimation:} Trained a two-stage PyTorch pipeline (U-Net localizer, ResNet ensemble) with AI-assisted development, reaching \textbf{0.019 MAE} on the public leaderboard vs.\ 0.129 for a mean baseline; cut validation error 14\% by diagnosing overfitting and restoring rotation augmentation
+  \item \textbf{LLM Refusal Prediction:} Predicted whether a language model refuses a request from 9 numeric features; explored interactions with correlation heatmaps and pair plots, then compared single-feature, feature-pair, polynomial, and MLP classifiers under stratified 5-fold cross-validation, raising macro F1 from 0.61 to \textbf{0.80}
+  % to drop the ranking, delete the last parenthesis of the next item
+  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch pipeline (U-Net localizer, ResNet ensemble); ran the GPU training and chose which approaches to keep, reaching 0.019 public MAE vs.\ 0.129 for a mean baseline (\textbf{ranked 2nd on the public leaderboard})
+\end{itemize}
+\vspace{-5pt}
+
+\textbf{Graduate ML \& Data Science Coursework} | Python, PyTorch, Gymnasium/MuJoCo, NumPy, SciPy, NLTK, LIME \hfill 2026
+\vspace{-7pt}
+\begin{itemize}
+  \item \textbf{Reinforcement Learning:} Implemented REINFORCE, PPO's clipped objective, and a learned value baseline in a course framework; PPO reached a return of 1,420 on HalfCheetah where vanilla policy gradient failed to learn
+  \item \textbf{NLP:} Wrote preprocessing and LIME explanations for a naive Bayes sentiment classifier on 50,000 reviews (87\% accuracy)
+  \item \textbf{Statistics \& Foundations:} Wrote logistic regression from scratch in NumPy; ran t-tests, Mann--Whitney U, and 1,000-iteration permutation tests on Reddit activity and chess ratings
 \end{itemize}
 \vspace{-5pt}
 
@@ -182,8 +192,8 @@ right=0.5in]{geometry}              % specify right page margin
   \item Developed real-time voice feedback on detected objects and their location to guide blind individuals
   \item Documented hardware schematics and software, with automated installation scripts for reproducible deployment
 \end{itemize}
+\vspace{-5pt}
 
-\newpage % keeps this heading with its bullets
 \textbf{Multi-Paradigm Wordle Puzzle Solver AI Agent} | Python, Streamlit, Information Theory, AI | \href{https://github.com/faycalki/ai-vs-words}{GitHub} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
@@ -212,7 +222,7 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{Dreamy Pastures (Multiplayer Board Game Engine)} | Java, UML, OOP, Multiplayer | \href{https://github.com/faycalki/Dreamy-Pastures}{GitHub} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
-  \item Collaboratively developed local multiplayer board game supporting up to 4 concurrent players with real-time state synchronization and turn-based game logic, demonstrating OOP Design Patterns, and extensive UML Documentation
+  \item Co-developed a turn-based game for up to 4 local players using OOP design patterns and UML documentation
 \end{itemize}
 
 %\textbf{Design Patterns Library} | Java, UML | \href{https://github.com/faycalki/OOP-Design-Patterns}{GitHub} \hfill 2024
@@ -227,7 +237,7 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{RSA Encryption \& Decryption System} | Python, RSA, Security | \href{https://github.com/faycalki/RSA_Encryption_and_decryption}{GitHub} \hfill 2021
 \vspace{-7pt}
 \begin{itemize}
-  \item Implemented RSA file and string encryption without cryptographic libraries, writing modules for prime generation, modular exponentiation, Euler's totient function, and extended GCD
+  \item Implemented RSA file and string encryption from scratch: prime generation, modular exponentiation, extended GCD
 %  \item Developed modular encryption system supporting both file and string encryption/decryption with Unicode numeral representation, integrating multiple in-house implementations of the algorithms (prime generation, modular arithmetic, extended GCD) into a cohesive cryptographic framework
   %\item Built RSA encryption from mathematical foundations using self-developed modules for prime generation, modular arithmetic, modular exponentiation, Euler's totient function, and extended GCD, without cryptographic libraries.
 \end{itemize}
@@ -268,9 +278,9 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{Frameworks \& Libraries:} PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, NumPy, SciPy, pandas, Matplotlib, Seaborn, OpenCV, NLTK, LIME, Gymnasium/MuJoCo, YOLOv10, Flask, Streamlit, REST API, JDBC, PDFBox \\
 \textbf{Tools \& Platforms:} Git, GitHub, Weights \& Biases, Docker, Jupyter, Conda, uv, Hydra, CUDA, PostgreSQL, AWS, Azure, Linux/Unix, Windows, Raspberry Pi, Arduino, Mathematica, Gradle, Figma, Unity, UML \\
 \textbf{Machine Learning Methods:} Supervised classification \& regression (linear, ridge, lasso \& logistic regression, perceptron, k-nearest neighbors (k-NN), naive \& Gaussian Bayes classifiers, support vector machines (SVMs), decision trees), kernel methods (kernel trick, Parzen windows), ensemble methods (bagging, random forests, AdaBoost, gradient boosting), clustering (k-means, hierarchical), density estimation, probabilistic graphical models (Bayesian networks), dimensionality reduction (PCA, t-SNE, UMAP, autoencoders), maximum likelihood \& Bayesian inference \\
-\textbf{Deep Learning \& Computer Vision:} Multilayer perceptrons (MLPs), backpropagation, convolutional neural networks (CNNs, ResNet, U-Net), batch normalization, dropout, learning-rate schedules, data augmentation, transfer \& self-supervised learning, image filtering, edge detection \& segmentation, vision transformers (ViT), vision-language models (VLMs) \\
+\textbf{Deep Learning \& Computer Vision:} Multilayer perceptrons (MLPs), backpropagation, convolutional neural networks (CNNs, ResNet), batch normalization, dropout, learning-rate schedules, data augmentation, transfer \& self-supervised learning, image filtering, edge detection \& segmentation, vision transformers (ViT), vision-language models (VLMs) \\
 \textbf{NLP, LLMs \& Reinforcement Learning:} Text preprocessing, tokenization, TF-IDF, word embeddings, sentiment classification, attention \& transformers (GPT-style decoder from scratch), LoRA, retrieval-augmented generation (RAG), LLM agents \& tool calling, policy gradients (REINFORCE), proximal policy optimization (PPO), Q-learning \\
-\textbf{ML Workflow, Optimization \& Evaluation:} Problem formulation \& success metrics, train/validation/test splitting, data leakage prevention, cross-validation (K-fold, stratified, grouped), hyperparameter tuning (grid \& randomized search), stochastic gradient descent (SGD), Adam, L1/L2 regularization, early stopping, bias--variance decomposition, learning-curve diagnosis, model evaluation (macro F1, precision/recall, ROC AUC, calibration), error analysis, model interpretability, experiment tracking \\
+\textbf{ML Workflow, Optimization \& Evaluation:} Problem formulation \& success metrics, train/validation/test splitting, data leakage prevention, cross-validation (K-fold, stratified), hyperparameter tuning (grid \& randomized search), stochastic gradient descent (SGD), Adam, L1/L2 regularization, early stopping, bias--variance decomposition, learning-curve diagnosis, model evaluation (macro F1, precision/recall, ROC AUC, calibration), error analysis, model interpretability, experiment tracking \\
 \textbf{Data Science \& Statistics:} API data collection, data quality assessment \& cleaning, exploratory data analysis (EDA), data visualization, feature engineering \& selection (filter, wrapper, embedded), missing-value imputation, outlier detection, feature scaling, categorical \& target encoding, class imbalance (resampling, SMOTE), hypothesis testing (t-tests, ANOVA, Tukey HSD, Mann--Whitney U, chi-square), permutation tests, bootstrap confidence intervals, time-series forecasting (autoregression, ARIMA), graph learning (node embeddings) \\
 \textbf{ML Systems \& Deployment:} Model serving \& inference APIs, model registries, virtualization \& containerization, data- \& model-parallel distributed training, GPU computing, cloud \& serverless computing, performance monitoring, data drift detection, model retraining \\
 \textbf{AI Foundations \& Applications:} Information theory, AI agents (information-theoretic, model-based, goal-based, utility-based, logic-based), algorithmic bias \& fairness metrics, AI applications in science \& robotics \\
@@ -279,9 +289,8 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{Computer Science:} Software Design, Operating Systems, Advanced Data Structures \& Algorithms, Database Systems, Computer Networks, Algorithm Analysis, Systems Programming, Digital Electronics and Digital Signal Processing, Simulation and Modeling, Computer Organization \& Architecture, Object-Oriented Design \\
 \textbf{Software Engineering:} Object-Oriented Programming (OOP), MVC Architecture, System Design, Parallel Processing, Procedural Programming, Logic Programming, Database Programming \\
 \textbf{Algorithmic Paradigms:} Divide and Conquer, Greedy Algorithms, Dynamic Programming, Decrease and Conquer \\
-\textbf{Domain Expertise:} Low-level programming, Game Engines, Security/Cryptography, Server Infrastructure, GIS, Computer Graphics, Haptics, VR/AR, GPU, CPU \\
-\textbf{Embedded Systems \& Hardware:} Hardware Design, Hardware Schematics, Debouncing, Automation \\
-\textbf{Methodologies:} Agile, Scrum, DevOps \\
+\textbf{Domain Expertise:} Low-level programming, Game Engines, Security/Cryptography, Servers, GIS, Computer Graphics, Haptics, VR/AR, GPU, CPU \\
+\textbf{Embedded Systems \& Hardware:} Hardware Design, Schematics, Debouncing, Automation \quad \textbf{Methodologies:} Agile, Scrum, DevOps \\
 \textbf{Languages:} English (Native), French, Standard Arabic (Professional), Saudi Arabic (Professional), Darija (Native)\\
 
 
