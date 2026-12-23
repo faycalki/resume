@@ -107,7 +107,7 @@ right=0.5in]{geometry}              % specify right page margin
 \vspace{-7pt}
 \begin{itemize}
   \item Run weekly \textbf{Mathematica/Wolfram Language} labs for undergraduate students, teaching functional \& symbolic programming: expressions, lists, functions, recursion, iteration, differentiation, integration, and 2D/3D graphics
-  \item Present and solve lab problems live and hold dedicated office hours, reinforcing computational thinking and mathematical programming fluency across the class
+  \item Present and solve lab problems live and hold dedicated office hours, reinforcing computational thinking
 \end{itemize}
 \vspace{-5pt}
 
@@ -147,8 +147,10 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{NHL Expected-Goals Prediction \& Model Serving} (team of 4) | Python, scikit-learn, Flask, W\&B, pandas | \href{https://github.com/faycalki/IFT-6758}{GitHub} \hfill 2026
 \vspace{-7pt}
 \begin{itemize}
-  \item Engineered shot distance and angle features from \textbf{519,000+ NHL shots} and trained logistic regression baselines, tracked and registered in \textbf{Weights \& Biases}, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model: 0.77)
+  \item Engineered distance, angle, and empty-net features from \textbf{519,000+ NHL shots} and trained logistic regression baselines, tracked and registered in \textbf{Weights \& Biases}, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model: 0.77)
+  \item Created \textbf{19 figures} on shot patterns and model quality (ROC, calibration), showing a 90\%-accurate baseline never predicted a goal; fixed game-ID ranges in the NHL API extraction and removed playoff games from training data
   \item Built the \textbf{model-as-a-service}: a Flask inference API and Python client with live model swapping from the W\&B registry, used by the Streamlit app my team containerized with Docker and deployed to \textbf{Google Cloud Run}
+  \item Reviewed teammates' pull requests and enforced the branching workflow, keeping raw datasets out of version control
 \end{itemize}
 \vspace{-5pt}
 
@@ -157,7 +159,7 @@ right=0.5in]{geometry}              % specify right page margin
 \begin{itemize}
   \item \textbf{LLM Refusal Prediction:} Predicted whether a language model refuses a request from 9 numeric features; explored interactions with correlation heatmaps and pair plots, then compared single-feature, feature-pair, polynomial, and MLP classifiers under stratified 5-fold cross-validation, raising macro F1 from 0.61 to \textbf{0.80}
   % to drop the ranking, delete the last parenthesis of the next item
-  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch pipeline (U-Net localizer, ResNet ensemble); ran the GPU training and chose which approaches to keep, reaching 0.019 public MAE vs.\ 0.129 for a mean baseline (\textbf{ranked 2nd on the public leaderboard})
+  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch U-Net/ResNet pipeline; ran GPU training and chose approaches, reaching 0.019 MAE vs.\ 0.129 mean baseline (\textbf{ranked 2nd on the public leaderboard})
 \end{itemize}
 \vspace{-5pt}
 
@@ -277,7 +279,7 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{Programming Languages:} Python, Java, C, C++, Bash/Shell, MBScript, Assembly (MIPS, RISC-V), LaTeX, SQL, Wolfram Language \\
 \textbf{Frameworks \& Libraries:} PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, NumPy, SciPy, pandas, Matplotlib, Seaborn, OpenCV, NLTK, LIME, Gymnasium/MuJoCo, YOLOv10, Flask, Streamlit, REST API, JDBC, PDFBox \\
 \textbf{Tools \& Platforms:} Git, GitHub, Weights \& Biases, Docker, Jupyter, Conda, uv, Hydra, CUDA, PostgreSQL, AWS, Azure, Linux/Unix, Windows, Raspberry Pi, Arduino, Mathematica, Gradle, Figma, Unity, UML \\
-\textbf{Machine Learning Methods:} Supervised classification \& regression (linear, ridge, lasso \& logistic regression, perceptron, k-nearest neighbors (k-NN), naive \& Gaussian Bayes classifiers, support vector machines (SVMs), decision trees), kernel methods (kernel trick, Parzen windows), ensemble methods (bagging, random forests, AdaBoost, gradient boosting), clustering (k-means, hierarchical), density estimation, probabilistic graphical models (Bayesian networks), dimensionality reduction (PCA, t-SNE, UMAP, autoencoders), maximum likelihood \& Bayesian inference \\
+\textbf{Machine Learning Methods:} Classification \& regression (linear, ridge, lasso \& logistic regression, perceptron, k-nearest neighbors, naive \& Gaussian Bayes, support vector machines (SVMs), decision trees), kernel methods (kernel trick, Parzen windows), ensemble methods (bagging, random forests, AdaBoost, gradient boosting), clustering (k-means, hierarchical), density estimation, probabilistic graphical models (Bayesian networks), dimensionality reduction (PCA, t-SNE, UMAP, autoencoders), maximum likelihood \& Bayesian inference \\
 \textbf{Deep Learning \& Computer Vision:} Multilayer perceptrons (MLPs), backpropagation, convolutional neural networks (CNNs, ResNet), batch normalization, dropout, learning-rate schedules, data augmentation, transfer \& self-supervised learning, image filtering, edge detection \& segmentation, vision transformers (ViT), vision-language models (VLMs) \\
 \textbf{NLP, LLMs \& Reinforcement Learning:} Text preprocessing, tokenization, TF-IDF, word embeddings, sentiment classification, attention \& transformers (GPT-style decoder from scratch), LoRA, retrieval-augmented generation (RAG), LLM agents \& tool calling, policy gradients (REINFORCE), proximal policy optimization (PPO), Q-learning \\
 \textbf{ML Workflow, Optimization \& Evaluation:} Problem formulation \& success metrics, train/validation/test splitting, data leakage prevention, cross-validation (K-fold, stratified), hyperparameter tuning (grid \& randomized search), stochastic gradient descent (SGD), Adam, L1/L2 regularization, early stopping, bias--variance decomposition, learning-curve diagnosis, model evaluation (macro F1, precision/recall, ROC AUC, calibration), error analysis, model interpretability, experiment tracking \\
@@ -286,8 +288,8 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{AI Foundations \& Applications:} Information theory, AI agents (information-theoretic, model-based, goal-based, utility-based, logic-based), algorithmic bias \& fairness metrics, AI applications in science \& robotics \\
 \textbf{Data Science \& AI Coursework:} Fundamentals of Machine Learning, Data Science, Artificial Intelligence, Intro Data Science \\
 \textbf{Mathematics:} Vector Calculus, Multivariable Calculus, Advanced Linear Algebra, Mathematical Modeling, Probability and Statistics, Discrete Structures, Real Analysis, Mathematical Optimization, Modern Algebra, Differential Equations, Physics\\
-\textbf{Computer Science:} Software Design, Operating Systems, Advanced Data Structures \& Algorithms, Database Systems, Computer Networks, Algorithm Analysis, Systems Programming, Digital Electronics and Digital Signal Processing, Simulation and Modeling, Computer Organization \& Architecture, Object-Oriented Design \\
-\textbf{Software Engineering:} Object-Oriented Programming (OOP), MVC Architecture, System Design, Parallel Processing, Procedural Programming, Logic Programming, Database Programming \\
+\textbf{Computer Science:} Software Design, Operating Systems, Advanced Data Structures \& Algorithms, Database Systems, Computer Networks, Algorithm Analysis, Systems Programming, Digital Electronics \& Signal Processing, Simulation \& Modeling, Computer Architecture \\
+\textbf{Software Engineering:} Object-Oriented Programming \& Design (OOP), MVC Architecture, System Design, Parallel Processing, Procedural Programming, Logic Programming, Database Programming \\
 \textbf{Algorithmic Paradigms:} Divide and Conquer, Greedy Algorithms, Dynamic Programming, Decrease and Conquer \\
 \textbf{Domain Expertise:} Low-level programming, Game Engines, Security/Cryptography, Servers, GIS, Graphics, Haptics, VR/AR, GPU, CPU \\
 \textbf{Embedded Systems \& Hardware:} Hardware Design, Schematics, Debouncing, Automation \quad \textbf{Methodologies:} Agile, Scrum, DevOps \\
