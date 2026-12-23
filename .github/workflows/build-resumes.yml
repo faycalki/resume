@@ -1,0 +1,63 @@
+name: Build resume PDFs
+
+# Rebuilds a PDF next to every .tex file whenever a .tex file changes.
+# The portfolio links to these PDFs, so keep the file names stable.
+on:
+  push:
+    branches: ['**']
+    paths:
+      - '*.tex'
+      - '.github/workflows/build-resumes.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-resumes-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0 # the build reads each file's last change date
+
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy --no-install-recommends \
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-extra cm-super
+
+      - name: Build the PDFs
+        run: |
+          export FORCE_SOURCE_DATE=1
+          mkdir "$RUNNER_TEMP/build"
+          for tex in *.tex; do
+            echo "::group::$tex"
+            # Date the PDF by the last change, so an unchanged resume gives an identical PDF.
+            export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- "$tex")
+            # The second run settles links and references.
+            for run in 1 2; do
+              pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error \
+                -output-directory="$RUNNER_TEMP/build" "$tex"
+            done
+            echo "::endgroup::"
+          done
+          cp "$RUNNER_TEMP"/build/*.pdf .
+
+      - name: Commit the PDFs
+        run: |
+          git add -- *.pdf
+          if git diff --cached --quiet; then
+            echo "The PDFs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build resume PDFs"
+          git pull --rebase
+          git push
