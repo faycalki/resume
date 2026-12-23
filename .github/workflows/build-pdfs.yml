@@ -1,0 +1,60 @@
+name: Build PDFs
+
+# Compiles every LaTeX document in the repo and commits the PDF next to its .tex file.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.tex'
+      - '.github/workflows/build-pdfs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One build at a time, so two quick pushes don't race to commit PDFs.
+concurrency:
+  group: build-pdfs-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }} # latest commit on the branch, including earlier PDF commits
+          fetch-depth: 0 # full history, to date each PDF by its .tex file's last commit
+
+      # TeX Live 2025 is the version the resumes are compiled with locally.
+      # SOURCE_DATE_EPOCH makes an unchanged .tex file produce an identical PDF.
+      - name: Compile
+        shell: bash
+        run: |
+          git ls-files '*.tex' | while IFS= read -r tex; do
+            grep -q '^[[:space:]]*\\documentclass' "$tex" || continue
+            echo "::group::$tex"
+            docker run --rm --network none \
+              --user "$(id -u):$(id -g)" \
+              -e HOME=/tmp \
+              -e SOURCE_DATE_EPOCH="$(git log -1 --format=%ct -- "$tex")" \
+              -v "$PWD:/work" -w /work \
+              texlive/texlive:TL2025-historic \
+              latexmk -cd -pdf -interaction=nonstopmode -halt-on-error -file-line-error "$tex"
+            echo "::endgroup::"
+          done
+
+      # Pushes made with the workflow's own token don't start another run.
+      - name: Commit PDFs
+        shell: bash
+        run: |
+          git add -- '*.pdf'
+          if git diff --cached --quiet; then
+            echo "PDFs are already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Build PDFs from $(git rev-parse --short HEAD)"
+          git pull --rebase
+          git push
