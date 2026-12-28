@@ -113,13 +113,13 @@ right=0.5in]{geometry}              % specify right page margin
 
 
 \textbf{Founder \& Full-Stack Developer,} AI Object Detection Framework and Educational Tool \hfill May 2024 -- Sep 2024 \\
-\textit{Grant-funded entrepreneurial venture supported by Mount Allison University} -- Sackville, NB | \href{https://github.com/faycalki/object-detection-educator}{GitHub} \\
+\textit{Grant-funded entrepreneurial venture supported by Mount Allison University} -- Sackville, NB | \href{https://github.com/faycalki/object-detection-educator}{GitHub} | \href{https://www.faycalkilali.com/work/object-detection/}{Case Study} \\
 
 \vspace{-7pt}
 \begin{itemize}
     \item Secured \$5,000 for an AI-powered educational tool: \$4,000 TD Ignite Grant and \$1,000 third-place pitch award
-    \item Implemented YOLOv10 object detection with a Flask backend, Streamlit web app, and Tkinter GUI in 243 languages
-    \item Built image/video detection workflows and a multilingual educational game using translated object names; integrated REST APIs, multi-platform deployment, and technical documentation.
+    \item Built a \textbf{Flask REST API} around pretrained YOLOv10 detectors that picks a model size and annotates images and videos
+    \item Designed a multilingual guessing game (130+ languages) and wrote its backend; directed an AI coding agent to build the Streamlit web and Tkinter desktop interfaces
 \end{itemize}
 \vspace{-5pt}
 
@@ -130,7 +130,7 @@ right=0.5in]{geometry}              % specify right page margin
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Technical Lead,} Greater Dorchester Moving Forward -- Dorchester, NB \hfill Jan 2023 -- August 2023 \\
+\textbf{Technical Lead,} Greater Dorchester Moving Forward -- Dorchester, NB \hfill Jan 2023 -- Aug 2023 \\
 \vspace{-7pt}
 \begin{itemize}
   \item Spearheaded technology operations for a nonprofit, leading data collection, mapping, and software development
@@ -144,11 +144,11 @@ right=0.5in]{geometry}              % specify right page margin
 
 \section*{Selected Projects}
 
-\textbf{NHL Expected-Goals Prediction \& Model Serving} (team of 4) | Python, scikit-learn, Flask, W\&B, pandas | \href{https://github.com/faycalki/IFT-6758}{GitHub} \hfill 2026
+\textbf{NHL Expected-Goals Prediction \& Model Serving} (team of 4) | Python, scikit-learn, Flask | \href{https://github.com/faycalki/IFT-6758}{GitHub} | \href{https://www.faycalkilali.com/work/nhl-expected-goals/}{Case Study} \hfill 2026
 \vspace{-7pt}
 \begin{itemize}
   \item Engineered distance, angle, and empty-net features from \textbf{519,000+ NHL shots} and trained logistic regression baselines, tracked and registered in \textbf{Weights \& Biases}, reaching \textbf{0.71 ROC AUC} on a held-out season (team's best model: 0.77)
-  \item Created \textbf{19 figures} on shot patterns and model quality (ROC, calibration), showing a 90\%-accurate baseline never predicted a goal; fixed game-ID ranges in the NHL API extraction and removed playoff games from training data
+  \item Created \textbf{19 figures} on shot patterns and model quality (ROC, calibration), showing a 90\%-accurate baseline never predicted a goal; traced impossible long-range goals to a rink-side error in our own data pipeline
   \item Built the \textbf{model-as-a-service}: a Flask inference API and Python client with live model swapping from the W\&B registry, used by the Streamlit app my team containerized with Docker and deployed to \textbf{Google Cloud Run}
   \item Reviewed teammates' pull requests and enforced the branching workflow, keeping raw datasets out of version control
 \end{itemize}
@@ -157,9 +157,9 @@ right=0.5in]{geometry}              % specify right page margin
 \textbf{Machine Learning Kaggle Competitions} (solo, graduate course) | Python, scikit-learn, pandas, Seaborn, PyTorch \hfill 2026
 \vspace{-7pt}
 \begin{itemize}
-  \item \textbf{LLM Refusal Prediction:} Predicted whether a language model refuses a request from 9 numeric features; explored interactions with correlation heatmaps and pair plots, then compared single-feature, feature-pair, polynomial, and MLP classifiers under stratified 5-fold cross-validation, raising macro F1 from 0.61 to \textbf{0.80}
+  \item \textbf{LLM Refusal Prediction} (\href{https://www.faycalkilali.com/work/llm-refusal-prediction/}{Case Study})\textbf{:} Predicted whether a language model refuses a request from 9 numeric features; explored interactions with correlation heatmaps and pair plots, then compared single-feature, feature-pair, polynomial, and MLP classifiers under stratified 5-fold cross-validation, raising macro F1 from 0.61 to \textbf{0.80}
   % to drop the ranking, delete the last parenthesis of the next item
-  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch U-Net/ResNet pipeline; ran GPU training and chose approaches, reaching 0.019 MAE vs.\ 0.129 mean baseline (\textbf{ranked 2nd on the public leaderboard})
+  \item \textbf{Gravitational Lens Mass Estimation:} Directed AI tools to build a two-stage PyTorch U-Net/ResNet pipeline; ran GPU training and chose approaches, reaching 0.019 dex MAE vs.\ 0.129 mean baseline (\textbf{2nd on the public leaderboard})
 \end{itemize}
 \vspace{-5pt}
 
@@ -173,22 +173,22 @@ right=0.5in]{geometry}              % specify right page margin
 \vspace{-5pt}
 
 \newpage % keeps this heading with its bullets
-\textbf{Content-Aware Enterprise Document Search \& Management System} | Java, PostgreSQL, JDBC, Scrum | \href{https://github.com/faycalki/Document-Search-and-Management-System}{GitHub} \hfill 2025
+\textbf{Content-Aware Enterprise Document Search \& Management System} (team of 3) | Java, PostgreSQL | \href{https://github.com/faycalki/Document-Search-and-Management-System}{GitHub} \hfill 2025
 \vspace{-7pt}
 \begin{itemize}
 \item \textbf{Architected} a decoupled \textbf{MVC} system using \textbf{Dependency Injection} to reduce front-end/back-end coupling
-\item \textbf{Designed} a hybrid search: PostgreSQL \texttt{tsvector} metadata lookup ($O(\log n)$) plus a custom Java regex engine for PDFs
+\item \textbf{Built} the PostgreSQL storage layer and a hybrid search: \texttt{tsvector} file-name lookup plus regex search inside PDFs
 %\item \textbf{Engineered} a content-aware search engine using \textbf{Apache PDFBox} to index binary PDF data (\texttt{BYTEA}), and optimized data removal logic to eliminate redundant SQL queries, ensuring efficient $O(1)$ (constant) removal performance.
 %\item \textbf{Enforced} rigorous software engineering standards across the development lifecycle, mandating strict \textbf{Git} branching strategies (feature/release workflows), atomic commits, and comprehensive \textbf{JavaDoc} documentation to ensure repository health and code maintainability.
 %\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing sprint backlogs and user stories, while establishing \textbf{DevOps} best practices for version control (branching strategies, CI/CD pipelines) to ensure stable releases.
 %\item \textbf{Established} Scrum best practices by authoring comprehensive technical documentation including UML architectural diagrams and API specifications
 %\item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow by managing Sprint backlogs and User Stories, while serving as Technical Lead to resolve merge conflicts and enforce atomic commit standards.
 \item \textbf{Orchestrated} the team's \textbf{Agile/Scrum} workflow as \textbf{Technical Lead}, mentoring peers on Git and managing technical debt
-\item \textbf{Established} \textbf{DevOps} and documentation standards, authoring UML diagrams and configuring \textbf{CI/CD} pipelines (Gradle)
+\item \textbf{Established} Git branching and documentation standards, authoring UML diagrams, JavaDoc, and installation guides
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Room Scanner \& Voice Guidance System} | Python, YOLOv10, Raspberry Pi, Bash, Computer Vision | \href{https://github.com/faycalki/room-scanner-rpi}{GitHub} \hfill 2024
+\textbf{Room Scanner \& Voice Guidance System} (team of 3) | Python, YOLOv10, Raspberry Pi, Bash | \href{https://github.com/faycalki/room-scanner-rpi}{GitHub} | \href{https://www.faycalkilali.com/demos/room-scanner/}{Demo} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
   \item Integrated computer vision with custom circuits (GPIO, LEDs, push-buttons) using hardware and software debouncing
@@ -197,15 +197,15 @@ right=0.5in]{geometry}              % specify right page margin
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Multi-Paradigm Wordle Puzzle Solver AI Agent} | Python, Streamlit, Information Theory, AI | \href{https://github.com/faycalki/ai-vs-words}{GitHub} \hfill 2024
+\textbf{Multi-Paradigm Wordle Puzzle Solver AI Agent} | Python, Information Theory, AI | \href{https://github.com/faycalki/ai-vs-words}{GitHub} | \href{https://www.faycalkilali.com/work/word-solver/}{Case Study} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
-  \item Built an agent combining four AI paradigms, using entropy and information gain to solve puzzles in 3--5 guesses 
-  \item Architected Streamlit visualization dashboard displaying real-time AI decision-making, with $O(W^2L)$ time complexity
+  \item Built an agent combining four AI paradigms that guesses by highest expected information gain, in $O(W^2L)$ time
+  \item Averages \textbf{3.81 guesses} over all 3,264 words in its list, vs.\ 4.35 for random valid guesses; solves 97.9\% within six
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Multivariate Regression Framework} | Python, PyTorch, NumPy, Machine Learning, AI | \href{https://github.com/faycalki/MultivariateRegression}{GitHub} \hfill 2024
+\textbf{Multivariate Regression Framework} | Python, PyTorch, NumPy, Machine Learning, AI | \href{https://github.com/faycalki/MultivariateRegression}{GitHub} | \href{https://www.faycalkilali.com/demos/regression/}{Demo} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
   \item Implemented gradient descent, L2 regularization (Ridge), and closed-form solutions in PyTorch and NumPy
@@ -213,10 +213,10 @@ right=0.5in]{geometry}              % specify right page margin
 \end{itemize}
 \vspace{-5pt}
 
-\textbf{Bayesian Network Inference (Variable Elimination)} | Python, NumPy, Probabilistic Graphical Models | \href{https://github.com/faycalki/VariableEliminationAlgorithm}{GitHub} \hfill 2024
+\textbf{Bayesian Network Inference (Variable Elimination)} | Python, NumPy | \href{https://github.com/faycalki/VariableEliminationAlgorithm}{GitHub} | \href{https://www.faycalkilali.com/demos/bayesian-network/}{Demo} \hfill 2024
 \vspace{-7pt}
 \begin{itemize}
-  \item Implemented exact inference for discrete Bayesian networks: evidence restriction, factor products, and marginalization
+  \item Implemented exact inference for discrete Bayesian networks; matches brute-force results on \textbf{1,000 random networks}
 \end{itemize}
 \vspace{-5pt}
 
@@ -263,10 +263,10 @@ right=0.5in]{geometry}              % specify right page margin
 %\vspace{-5pt}
 
 
-\textbf{Open Source Video Games} | MBScript, Python, PHP | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=582428582}{Floris Evolved} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=1302156823}{Tainted Paths} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=770266833}{Medieval Conquests} \hfill 2015-2019
+\textbf{Open Source Video Games} | MBScript, Python, PHP | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=582428582}{Floris Evolved} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=1302156823}{Tainted Paths} | \href{https://steamcommunity.com/sharedfiles/filedetails/?id=770266833}{Medieval Conquests} \hfill 2015 -- 2019
 \vspace{-7pt}
 \begin{itemize}
-  \item Founded and led three game mods: \textbf{314,000+ active subscribers}, \textbf{1.3M+ unique visitors}, \textbf{90-95\% positive ratings}
+  \item Led three game mods as founder or co-founder: \textbf{549,000+ lifetime Steam subscriptions}, \textbf{1.4M+ visitors}, \textbf{5-star ratings}
   \item Architected \& developed about 100,000 lines of MBScript \& Python, including \textbf{rule-based AI driving the behavior of in-game agents/NPCs} (retreating, limb damage, special animations) based on distance, health, and other attributes
   \item Managed distributed volunteer teams over multiple years across translation, art, testing, and design
 \end{itemize}
